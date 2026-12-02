@@ -329,3 +329,5 @@ Dass die IPU4P-Kameras des Surface Pro 7 unter Linux funktionieren, ist das Erge
 ## Haftungsausschluss & Lizenz
 
 Diese Anleitung wird ohne Gewähr bereitgestellt; das Bauen von Out-of-Tree-DKMS-Kernelmodulen ersetzt Standard-Kernelmodule auf dem System. Alle Upstream-Treiber, Patches und die Intel-Firmware unterliegen ihren jeweiligen Lizenzen.
+
+(done with a lot of support by Gemini 4 Neon high in Antigravity)
