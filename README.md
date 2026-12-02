@@ -329,3 +329,4 @@ Getting the Surface Pro 7 IPU4P cameras running on Linux is the result of years 
 ## Disclaimer & License
 
 This guide is provided as-is without warranty; building out-of-tree DKMS kernel modules replaces stock kernel modules on your system. All upstream drivers, patches, and Intel firmware remain subject to their respective licenses.
+(done with a lot of support by Gemini 4 Neon high in Antigravity)
